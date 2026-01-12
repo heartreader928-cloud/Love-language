@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+body{
+  margin:0;
+  background:#0b0b0b;
+  color:#fff;
+  font-family: Arial, sans-serif;
+}
+
+.container{
+  width:100%;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.page{
+  display:none;
+  text-align:center;
+  padding:20px;
+}
+
+.page.active{
+  display:block;
+}
+
+h1{
+  font-size:26px;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:16px;
+  line-height:1.6;
+  opacity:0.9;
+}
+
+button{
+  margin-top:25px;
+  padding:12px 28px;
+  border:none;
+  border-radius:25px;
+  background:#ff4d6d;
+  color:#fff;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.cat{
+  width:90px;
+  margin:20px auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- PAGE 1 -->
+  <div class="page active">
+    <img src="cat.png" class="cat">
+    <h1>Hey You ❤️</h1>
+    <p>
+      I don’t know the perfect way to start this,<br>
+      but I made this just for you.
+    </p>
+    <button onclick="next()">Next</button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page">
+    <img src="cat.png" class="cat">
+    <h1>You Matter</h1>
+    <p>
+      Your messages, your smile,<br>
+      they change my whole day.
+    </p>
+    <button onclick="next()">Next</button>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page">
+    <img src="cat.png" class="cat">
+    <h1>Little Moments</h1>
+    <p>
+      Late night talks, silly laughs,<br>
+      moments I never want to lose.
+    </p>
+    <button onclick="next()">Next</button>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div class="page">
+    <img src="cat.png" class="cat">
+    <h1>Stay With Me ❤️</h1>
+    <p>
+      Not just today,<br>
+      but in every tomorrow.
+    </p>
+  </div>
+
+</div>
+
+<script>
+let current = 0;
+let pages = document.getElementsByClassName("page");
+
+function next(){
+  pages[current].classList.remove("active");
+  current++;
+  if(current < pages.length){
+    pages[current].classList.add("active");
+  }
+}
+</script>
+
+</body>
+</html>
